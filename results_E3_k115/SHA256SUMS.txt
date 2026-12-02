@@ -1,0 +1,8 @@
+# SHA-256 Checksums for Experiment E3 (kappa = 1.15)
+# Generated: 2026-11-27 02:16:14
+a54e6897d4593dd08e460312ab4cf602cb6a3d9d772c2ea38fee31f7cd29fd6a  E3_best_Xvector.csv
+3f5ea2750f6ac6aefaa777d1e673d2ed84c51c438e3f474063c78faffd6703e2  E3_best_dispatch.csv
+d52f67b9fe6fc3756c7d9c7f822ca185f9b6668b8f3dbc70a0aa96681d095357  E3_convergence.csv
+1f96048abb38cc7c6b4633dbf64a91ab1ed521be99ef1502b885d608541e63c5  E3_deterministic_quad_ref.csv
+3b2479ba164baa583513ee01f86df3d9ec520bd03472e5fdd9fe98e276081c47  E3_postrun_qlims_verification.csv
+30259da70ec7235e834330fa0d11196402303af57c39259ac402704020d84692  E3_summary.csv

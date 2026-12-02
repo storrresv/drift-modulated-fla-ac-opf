@@ -1,0 +1,2 @@
+system,buses,gens,branches,dim,vmin_pu,vmax_pu,opf_converged,opf_cost_dh,opf_max_loading_pct
+IEEE_30_Bus_NoVPL,30,6,41,11,0.95,1.05,1,802.900080,88.2025
